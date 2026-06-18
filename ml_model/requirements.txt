@@ -1,0 +1,13 @@
+# PyTorch with CUDA 12.4 support
+# Install with: pip install torch==2.5.0 torchvision==0.20.0 --index-url https://download.pytorch.org/whl/cu124
+# Or for CUDA 12.1 (compatible with 12.4): pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+torch>=2.1.0
+torchvision>=0.16.0
+numpy==1.24.3
+pandas==2.1.4
+matplotlib==3.8.2
+seaborn==0.13.0
+scikit-learn==1.3.2
+pillow==10.1.0
+jupyter==1.0.0
+

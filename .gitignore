@@ -1,0 +1,56 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+logs/
+*.log
+
+# Frontend dependencies/build
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+
+# Backend env/cache
+backend/.env
+backend/__pycache__/
+
+# ML datasets
+ml_model/dataset/
+ml_model/hierarchical_dataset/
+
+# ML results
+ml_model/evaluation_results/
+
+# ML model weights / checkpoints
+ml_model/model/
+ml_model/model_flat/
+ml_model/checkpoints/
+ml_model/runs/
+
+# Model files by extension
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.joblib
+*.h5
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
